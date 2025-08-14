@@ -6,34 +6,55 @@
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width='40' align="left"/><h2>Hey there! I'm Ritesh</h2>
 
-<!-- ## 👋 &nbsp;Hey there! I'm Aditya -->
-
 ### 👨🏻‍💻 &nbsp;About Me
 
-💻 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.\
-🎓 &nbsp;I done my Bachelors Degree in Computer Science and Mathematics at the University of RTM,Nagpur,Maharashtra.\
-🌱 &nbsp;I'm on track for learning more about Full Stack Web Development, Mobile App Development, and Windows App Developmet.\
-✍️ &nbsp;In my free time, I pursue Graphic Design and Blog Writing as hobbies/side hustles.\
-💬 &nbsp;Feel free to reach out to me for any freelancing Project,College Project & also for e-learning purpose.\
-✉️ &nbsp;You can shoot me an email at mrriteshjangir@gmail.com! I'll try to respond as soon as I can.\
-<!-- 📄 &nbsp;Please have a look at my [Résumé](https://www.adityavsingh.com/resume.html) for more details about me. I'm open to feedback and suggestions! -->
+💻 &nbsp;Full Stack Developer with 3.5+ years of experience in MERN stack, cloud hosting, and server management.\
+🎓 &nbsp;Bachelor’s Degree in Computer Science & Mathematics from RTM Nagpur University, Maharashtra.\
+🚀 &nbsp;Experienced in developing scalable web applications, backend APIs, and integrating multiple 3rd-party services.\
+🌱 &nbsp;Currently exploring advanced backend optimizations, cloud automation, and large-scale data processing.\
+💬 &nbsp;Available for freelancing, collaborations, and tech discussions.\
+✉️ &nbsp;Email me at **mrriteshjangir@gmail.com** and I’ll get back to you as soon as I can.
 
+---
 
+### 🛠 &nbsp;Tech Stack & Tools
 
-### 🛠 &nbsp;Tech Stack
-
+**Languages & Frameworks**  
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java&logoColor=FFA518)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
 ![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
+![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java)&nbsp;
+![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=c)&nbsp;
+![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=c%2B%2B)&nbsp;
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap)&nbsp;
+
+**Web & App Development**  
+![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=html5)&nbsp;
+![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=css3)&nbsp;
+![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter)&nbsp;
+
+**Databases & Messaging**  
+![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
+![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql)&nbsp;
+![Redis](https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis)&nbsp;
+![WebSockets](https://img.shields.io/badge/-WebSockets-05122A?style=flat&logo=socket.io)&nbsp;
+
+**Cloud & DevOps**  
+![DigitalOcean](https://img.shields.io/badge/-DigitalOcean-05122A?style=flat&logo=digitalocean)&nbsp;
+![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws)&nbsp;
+![Nginx](https://img.shields.io/badge/-Nginx-05122A?style=flat&logo=nginx)&nbsp;
+![PM2](https://img.shields.io/badge/-PM2-05122A?style=flat&logo=pm2)&nbsp;
+![Certbot](https://img.shields.io/badge/-Certbot-05122A?style=flat&logo=letsencrypt)&nbsp;
+
+**3rd-Party Integrations**  
+- **Authentication**: Google Auth API, Microsoft Auth API, Facebook (Meta) Auth, Twitter Auth  
+- **Social Posting**: Facebook Post API, Twitter Tweet API  
+- **Automation**: Zapier Triggers  
+- **Data & APIs**: Google Location API, Weather API, News API, Google FNS (Realtime Messaging)  
+- **Analytics**: Power BI Integration  
+- **Email**: Custom Email Dashboard, Resend Email API
+
+---
 
 ### ⚙️ &nbsp;GitHub Analytics
 
@@ -43,6 +64,8 @@
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mrriteshjangir&layout=compact&langs_count=8&theme=algolia"/>
 </a>
 </p>
+
+---
 
 ### 🤝🏻 &nbsp;Connect with Me
 
@@ -57,4 +80,4 @@
 -----
 Credits: [Ritesh Jangir](https://github.com/mrriteshjangir/)
 
-Last Edited on: 27/08/2021
+Last Edited on: 14/08/2025
