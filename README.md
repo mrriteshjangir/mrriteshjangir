@@ -1,82 +1,45 @@
+<h1 align="center">Ritesh Jangir</h1>
+<p align="center"><strong>Software Engineer · Backend &amp; Full-Stack Engineering</strong></p>
+<p align="center">Bengaluru, India · 5+ years of software engineering experience</p>
 <p align="center">
-  <img src="https://github.com/thompsonemerson/thompsonemerson/raw/master/cover-thompson.png" height="200"/>
-</p>
-
-<hr>
-
-<img alt="Night Coding" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width='40' align="left"/><h2>Hey there! I'm Ritesh</h2>
-
-### 👨🏻‍💻 &nbsp;About Me
-
-💻 &nbsp;Full Stack Developer with 3.5+ years of experience in MERN stack, cloud hosting, and server management.\
-🎓 &nbsp;Bachelor’s Degree in Computer Science & Mathematics from RTM Nagpur University, Maharashtra.\
-🚀 &nbsp;Experienced in developing scalable web applications, backend APIs, and integrating multiple 3rd-party services.\
-🌱 &nbsp;Currently exploring advanced backend optimizations, cloud automation, and large-scale data processing.\
-💬 &nbsp;Available for freelancing, collaborations, and tech discussions.\
-✉️ &nbsp;Email me at **mrriteshjangir@gmail.com** and I’ll get back to you as soon as I can.
-
----
-
-### 🛠 &nbsp;Tech Stack & Tools
-
-**Languages & Frameworks**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=c)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=c%2B%2B)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap)&nbsp;
-
-**Web & App Development**  
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=html5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=css3)&nbsp;
-![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter)&nbsp;
-
-**Databases & Messaging**  
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql)&nbsp;
-![Redis](https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis)&nbsp;
-![WebSockets](https://img.shields.io/badge/-WebSockets-05122A?style=flat&logo=socket.io)&nbsp;
-
-**Cloud & DevOps**  
-![DigitalOcean](https://img.shields.io/badge/-DigitalOcean-05122A?style=flat&logo=digitalocean)&nbsp;
-![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws)&nbsp;
-![Nginx](https://img.shields.io/badge/-Nginx-05122A?style=flat&logo=nginx)&nbsp;
-![PM2](https://img.shields.io/badge/-PM2-05122A?style=flat&logo=pm2)&nbsp;
-![Certbot](https://img.shields.io/badge/-Certbot-05122A?style=flat&logo=letsencrypt)&nbsp;
-
-**3rd-Party Integrations**  
-- **Authentication**: Google Auth API, Microsoft Auth API, Facebook (Meta) Auth, Twitter Auth  
-- **Social Posting**: Facebook Post API, Twitter Tweet API  
-- **Automation**: Zapier Triggers  
-- **Data & APIs**: Google Location API, Weather API, News API, Google FNS (Realtime Messaging)  
-- **Analytics**: Power BI Integration  
-- **Email**: Custom Email Dashboard, Resend Email API
-
----
-
-### ⚙️ &nbsp;GitHub Analytics
-
-<p align="center">
-<a href="https://github.com/mrriteshjangir">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mrriteshjangir&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mrriteshjangir&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://www.linkedin.com/in/ritesh-jangir-a6089a1b6/">LinkedIn</a> ·
+  <a href="mailto:mrriteshjangir@gmail.com">Email</a> ·
+  <a href="https://github.com/mrriteshjangir?tab=repositories">Repositories</a>
 </p>
 
 ---
 
-### 🤝🏻 &nbsp;Connect with Me
+I build SaaS applications, backend services and cloud-hosted products, with an emphasis on maintainable architecture, reliable APIs and automated testing. My professional work spans the software lifecycle: system design, implementation, integration, deployment and operations.
 
-<p align="center">
-<a href="https://www.linkedin.com/in/ritesh-jangir-a6089a1b6/"><img src="https://img.shields.io/badge/-Ritesh%20Jangir-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:mrriteshjangir@gmail.com"><img src="https://img.shields.io/badge/-mrriteshjangir@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://instagram.com/mrriteshjangir"><img src="https://img.shields.io/badge/-@mrriteshjangir-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/ritesh.jangir.39566"><img src="https://img.shields.io/badge/-Ritesh%20Jangir-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
-</p>
+### Engineering focus
 
------
-Credits: [Ritesh Jangir](https://github.com/mrriteshjangir/)
+- Backend architecture: REST APIs, data modeling, authentication and third-party integrations.
+- Product engineering: multi-tenant SaaS, real-time communication and web applications.
+- Cloud & delivery: AWS, Docker, CI/CD and infrastructure automation.
+- Quality engineering: integration tests, end-to-end tests and reproducible builds.
 
-Last Edited on: 14/08/2025
+### Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Node.js, TypeScript, JavaScript, Express, NestJS, PHP |
+| Frontend | React, Next.js, Angular |
+| Data | MySQL, PostgreSQL, MongoDB, DynamoDB, Redis |
+| Cloud & delivery | AWS, Docker, GitHub Actions, Linux, Nginx |
+| Testing | Jest, Supertest, Mocha, Chai, Vitest, Playwright |
+| Additional exposure | GraphQL, Flutter, Swift |
+
+### Selected public work
+
+| Project | Engineering focus |
+| --- | --- |
+| [StayAwake](https://github.com/mrriteshjangir/StayAwake) | Native macOS menu bar utility using Swift, AppKit, SwiftUI and IOKit; build packaging and smoke checks |
+| [Scholars](https://github.com/mrriteshjangir/scholars) | Bilingual Next.js site with static export and GitHub Actions deployment |
+| [Server Setup Guide](https://github.com/mrriteshjangir/server) | Ubuntu, Nginx, PM2 and TLS deployment documentation |
+| [GraphQL Demo](https://github.com/mrriteshjangir/graphQL-demo) | Earlier exploration of GraphQL schemas and resolvers |
+
+### How I approach engineering
+
+I value clear interfaces, practical trade-offs, safe configuration, readable documentation and tests that cover important behavior. My public repositories include both recent projects and earlier learning experiments; professional client and employer work is kept separate where confidentiality requires it.
+
+<p align="center"><strong>Build thoughtfully. Ship reliably. Keep learning.</strong></p>
