@@ -36,7 +36,8 @@ I build SaaS applications, backend services and cloud-hosted products, with an e
 | [StayAwake](https://github.com/mrriteshjangir/StayAwake) | Native macOS menu bar utility using Swift, AppKit, SwiftUI and IOKit; build packaging and smoke checks |
 | [Scholars](https://github.com/mrriteshjangir/scholars) | Bilingual Next.js site with static export and GitHub Actions deployment |
 | [Server Setup Guide](https://github.com/mrriteshjangir/server) | Ubuntu, Nginx, PM2 and TLS deployment documentation |
-| [GraphQL Demo](https://github.com/mrriteshjangir/graphQL-demo) | Earlier exploration of GraphQL schemas and resolvers |
+| [GraphQL Demo](https://github.com/mrriteshjangir/graphQL-demo) | GraphQL schemas, resolvers and tested query/mutation behavior |
+| Hospital dashboard demos: [Receptionist](https://github.com/mrriteshjangir/receptionist), [Doctor](https://github.com/mrriteshjangir/docter), [Nurse](https://github.com/mrriteshjangir/nurse) | Next.js/React frontend prototypes with synthetic data, typed browser storage and browser regression coverage |
 
 ### How I approach engineering
 
